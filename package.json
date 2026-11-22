@@ -13,8 +13,8 @@
   },
   "packageManager": "yarn@4.18.0",
   "devDependencies": {
-    "aberlaas": "2.44.0",
-    "firost": "5.11.2"
+    "aberlaas": "2.45.0",
+    "firost": "5.12.0"
   },
   "scripts": {
     "build": "./scripts/build",
